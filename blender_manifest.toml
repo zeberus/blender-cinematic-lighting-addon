@@ -1,0 +1,23 @@
+schema_version = "1.0.0"
+
+id = "cinematic_lighting_director"
+version = "1.0.0"
+name = "Cinematic Lighting Director"
+tagline = "Sahneyi analiz eden sinematik ışık rigleri"
+maintainer = "Codex"
+type = "add-on"
+
+tags = ["Lighting"]
+blender_version_min = "4.2.0"
+
+license = [
+  "SPDX:GPL-3.0-or-later",
+]
+
+[build]
+paths_exclude_pattern = [
+  "__pycache__/",
+  "/.git/",
+  "/*.zip",
+  "*.blend1",
+]
